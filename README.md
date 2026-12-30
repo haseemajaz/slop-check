@@ -1217,8 +1217,9 @@ Thank you to everyone who has made slop-check better:
 [Satya Srinivas Anandh](https://github.com/SatyaA27),
 [Dhanuja Thishakya Samaranayake](https://github.com/thisha-me),
 [NutF4n](https://github.com/ccsdsg2001),
-[aprasad-atlassian](https://github.com/aprasad-atlassian) and
-[Rockdrigo0806](https://github.com/Rockdrigo0806).
+[aprasad-atlassian](https://github.com/aprasad-atlassian),
+[Rockdrigo0806](https://github.com/Rockdrigo0806) and
+[Tisankan Jeyakumar](https://github.com/tisankanj).
 
 Want your name here? Pick up a [good first issue](https://github.com/tisankanj/slop-check/labels/good%20first%20issue).
 If you have already contributed, starring the repo also helps other developers find it.
